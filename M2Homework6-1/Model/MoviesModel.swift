@@ -10,7 +10,7 @@ import Foundation
 struct MovieCategory {
     let header: String
     var footer: String? = nil
-    let review: [Movie]
+    var review: [Movie]
     
     static func moviesMock() -> [MovieCategory] {
         [
