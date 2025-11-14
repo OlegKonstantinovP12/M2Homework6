@@ -11,7 +11,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		7CBFAA172EC73A5300BBDC71 /* Exceptions for "M2Homework6-1" folder in "M2Homework6-1" target */ = {
+		7CBFAA172EC73A5300BBDC71 /* Exceptions for "M2Homework6" folder in "M2Homework6-1" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -21,12 +21,12 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7CBFAA072EC73A5100BBDC71 /* M2Homework6-1 */ = {
+		7CBFAA072EC73A5100BBDC71 /* M2Homework6 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				7CBFAA172EC73A5300BBDC71 /* Exceptions for "M2Homework6-1" folder in "M2Homework6-1" target */,
+				7CBFAA172EC73A5300BBDC71 /* Exceptions for "M2Homework6" folder in "M2Homework6-1" target */,
 			);
-			path = "M2Homework6-1";
+			path = M2Homework6;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -45,7 +45,7 @@
 		7CBFA9FC2EC73A5100BBDC71 = {
 			isa = PBXGroup;
 			children = (
-				7CBFAA072EC73A5100BBDC71 /* M2Homework6-1 */,
+				7CBFAA072EC73A5100BBDC71 /* M2Homework6 */,
 				7CBFAA062EC73A5100BBDC71 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -74,7 +74,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				7CBFAA072EC73A5100BBDC71 /* M2Homework6-1 */,
+				7CBFAA072EC73A5100BBDC71 /* M2Homework6 */,
 			);
 			name = "M2Homework6-1";
 			packageProductDependencies = (
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 7CBFAA002EC73A5100BBDC71 /* Build configuration list for PBXProject "M2Homework6-1" */;
+			buildConfigurationList = 7CBFAA002EC73A5100BBDC71 /* Build configuration list for PBXProject "M2Homework6" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -147,7 +147,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = VHF67AFR4G;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "M2Homework6-1/Info.plist";
+				INFOPLIST_FILE = M2Homework6/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -183,7 +183,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = VHF67AFR4G;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "M2Homework6-1/Info.plist";
+				INFOPLIST_FILE = M2Homework6/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -334,7 +334,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7CBFAA002EC73A5100BBDC71 /* Build configuration list for PBXProject "M2Homework6-1" */ = {
+		7CBFAA002EC73A5100BBDC71 /* Build configuration list for PBXProject "M2Homework6" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7CBFAA1B2EC73A5300BBDC71 /* Debug */,
