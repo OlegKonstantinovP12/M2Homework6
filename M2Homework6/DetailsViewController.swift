@@ -9,16 +9,16 @@ import UIKit
 
 class DetailsViewController: UIViewController {
     
-    var item: Movie
-    init(item: Movie) {
-        self.item = item
-        super.init(nibName: nil, bundle: nil)
-    }
+    var item: Movie?
+//    init(item: Movie) {
+//        self.item = item
+//        super.init(nibName: nil, bundle: nil)
+//    }
     
-    private lazy var movieTitle = setupLabel(text: item.name, font: .boldSystemFont(ofSize: 20),alignment: .center)
-    private lazy var originalNameMovie = setupLabel(text: item.originalName ?? item.name, font: .systemFont(ofSize: 14), alignment: .center)
-    private lazy var yearLabel = setupLabel(text: String(item.year), font: .systemFont(ofSize: 14), alignment: .center)
-    private lazy var descriptionLabel = setupLabel(text: item.description, lines: 0)
+    private lazy var movieTitle = setupLabel(text: item?.name, font: .boldSystemFont(ofSize: 20),alignment: .center)
+    private lazy var originalNameMovie = setupLabel(text: item?.originalName, font: .systemFont(ofSize: 14), alignment: .center)
+    private lazy var yearLabel = setupLabel(text: String(item?.year ?? 0), font: .systemFont(ofSize: 14), alignment: .center)
+    private lazy var descriptionLabel = setupLabel(text: item?.description, lines: 0)
     
     private lazy var customView: UIView = {
         $0.translatesAutoresizingMaskIntoConstraints = false
@@ -63,6 +63,7 @@ class DetailsViewController: UIViewController {
     }(UIView())
     
     private lazy var posterImageView: UIImageView = {
+        guard let item = self.item else { return $0 }
         $0.translatesAutoresizingMaskIntoConstraints = false
         $0.image = UIImage(named: item.poster)
         $0.contentMode = .scaleAspectFit
@@ -87,8 +88,9 @@ class DetailsViewController: UIViewController {
         ])
     }
     
-    private func setupLabel(text: String, font: UIFont = .systemFont(ofSize: 16), alignment: NSTextAlignment = .left, lines: Int = 1) -> UILabel {
+    private func setupLabel(text: String?, font: UIFont = .systemFont(ofSize: 16), alignment: NSTextAlignment = .left, lines: Int = 1) -> UILabel {
         let label = UILabel()
+        guard let text = text else {return label}
         label.translatesAutoresizingMaskIntoConstraints = false
         label.text = text
         label.font = font
@@ -97,8 +99,11 @@ class DetailsViewController: UIViewController {
         
         return label
     }
-
-    required init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
+    deinit {
+        print("deinit")
     }
+
+//    required init?(coder: NSCoder) {
+//        fatalError("init(coder:) has not been implemented")
+//    }
 }

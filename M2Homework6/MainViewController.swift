@@ -61,7 +61,8 @@ extension MainViewController: UITableViewDelegate {
         
         tableView.deselectRow(at: indexPath, animated: true)
         
-        let vc = DetailsViewController(item: movieModel[indexPath.section].review[indexPath.row])
+        let vc = DetailsViewController()
+        vc.item = movieModel[indexPath.section].review[indexPath.row]
         navigationController?.pushViewController(vc, animated: true)
     }
     
