@@ -10,10 +10,6 @@ import UIKit
 class DetailsViewController: UIViewController {
     
     var item: Movie?
-//    init(item: Movie) {
-//        self.item = item
-//        super.init(nibName: nil, bundle: nil)
-//    }
     
     private lazy var movieTitle = setupLabel(text: item?.name, font: .boldSystemFont(ofSize: 20),alignment: .center)
     private lazy var originalNameMovie = setupLabel(text: item?.originalName, font: .systemFont(ofSize: 14), alignment: .center)
@@ -99,11 +95,4 @@ class DetailsViewController: UIViewController {
         
         return label
     }
-    deinit {
-        print("deinit")
-    }
-
-//    required init?(coder: NSCoder) {
-//        fatalError("init(coder:) has not been implemented")
-//    }
 }
